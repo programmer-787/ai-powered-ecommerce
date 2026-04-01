@@ -1,0 +1,55 @@
+# robots.txt for Lumina E-commerce
+# https://lumina.store/robots.txt
+
+User-agent: *
+Allow: /
+Allow: /products
+Allow: /products/*
+
+# Admin and Dashboard - Block from indexing
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /checkout
+Disallow: /api
+
+# Auth pages - Block from indexing
+Disallow: /auth
+
+# Search results - Block from indexing (prevent duplicate content)
+Disallow: /products?*
+
+# User-specific pages
+Disallow: /*?*userId=
+Disallow: /*?*session=
+
+# Allow all bots to access sitemap
+Sitemap: https://lumina.store/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /checkout
+Disallow: /auth
+
+# Bing specific
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /checkout
+Disallow: /auth
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
